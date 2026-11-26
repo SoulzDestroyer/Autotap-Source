@@ -2,6 +2,10 @@
 
 LiveContainer-compatible source for AutoTap iOS.
 
+## Website URL
+
+https://getautotap.com/
+
 ## Source URL
 
 Copy this URL and add it to LiveContainer:
