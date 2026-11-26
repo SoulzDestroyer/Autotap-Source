@@ -1,3 +1,4 @@
+
 {
   "name": "AutoTap",
   "identifier": "app.autotap.source",
@@ -6,20 +7,15 @@
       "name": "AutoTap",
       "bundleIdentifier": "app.autotap.AutoTap",
       "developerName": "AutoTap",
-      "subtitle": "AutoTap iOS app",
+      "version": "1.1.8",
+      "versionDate": "2026-11-23",
+      "versionDescription": "Updated to AutoTap 1.1.8 (build 63).",
+      "downloadURL": "https://github.com/SoulzDestroyer/Autotap-Source/releases/download/v1.1.8/AutoTap.ipa",
+      "localizedDescription": "AutoTap app.",
       "iconURL": "https://cdn.discordapp.com/icons/1556184920429305917/3bc123b9191cfd15242165a6b1ab17c4.webp?size=512",
-      "localizedDescription": "AutoTap version 1.1.7 (build 62). Requires iOS 17.4 or later.",
-      "versions": [
-        {
-          "version": "1.1.7",
-          "buildVersion": "62",
-          "date": "2026-11-07",
-          "downloadURL": "https://github.com/Ramneek121/autotap-releases/releases/download/app-1.1.7/AutoTap.ipa",
-          "size": 12835688,
-          "minOSVersion": "17.4"
-        }
-      ]
+      "size": 12837479,
+      "buildVersion": "63",
+      "minOSVersion": "17.4"
     }
-  ],
-  "news": []
+  ]
 }
