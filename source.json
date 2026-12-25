@@ -6,14 +6,14 @@
       "name": "AutoTap",
       "bundleIdentifier": "app.autotap.AutoTap",
       "developerName": "AutoTap",
-      "version": "1.1.11",
-      "versionDate": "2026-12-10",
-      "versionDescription": "Updated to AutoTap 1.1.11 (build 72).",
-      "downloadURL": "https://github.com/SoulzDestroyer/Autotap-Source/releases/download/v1.1.11/AutoTap.ipa",
+      "version": "1.1.13",
+      "versionDate": "2026-12-23",
+      "versionDescription": "Updated to AutoTap 1.1.13 (build 90).",
+      "downloadURL": "https://github.com/Ramneek121/autotap-releases/releases/download/app-90/AutoTap.ipa",
       "localizedDescription": "AutoTap app.",
       "iconURL": "https://cdn.discordapp.com/icons/1556184920429305917/3bc123b9191cfd15242165a6b1ab17c4.webp?size=512",
-      "size": 13020583,
-      "buildVersion": "72",
+      "size": 20331491,
+      "buildVersion": "90",
       "minOSVersion": "17.4"
     }
   ]
